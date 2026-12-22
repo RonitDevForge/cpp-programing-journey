@@ -1,6 +1,6 @@
 #include<iostream>
 using namespace std;
-
+//the frequency of each element
 int main()
 {
     int arr[6];
